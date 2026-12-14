@@ -1,0 +1,8572 @@
+{
+  "format": "FrameCraft",
+  "version": 1,
+  "units": "mm",
+  "settings": {
+    "length": 6000,
+    "width": 8000,
+    "height": 2650,
+    "spacing": 600
+  },
+  "boards": [
+    {
+      "id": "b0001",
+      "name": "запад н р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 375.0,
+        "z": 2887.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 5925
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0002",
+      "name": "запад в р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 375.0,
+        "z": 6962.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 2225.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0003",
+      "name": "запад н р2",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 525.0,
+        "z": 1812.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 3775
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0004",
+      "name": "запад в р2",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 525.0,
+        "z": 5887.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 4375.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0005",
+      "name": "восток н р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 375.0,
+        "z": 2887.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 5925
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0006",
+      "name": "восток в р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 375.0,
+        "z": 6962.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 2225.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0007",
+      "name": "восток н р2",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 525.0,
+        "z": 1812.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 3775
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0008",
+      "name": "восток в р2",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 525.0,
+        "z": 5887.5
+      },
+      "size": {
+        "x": 150.0,
+        "y": 150,
+        "z": 4375.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0009",
+      "name": "y=0 р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 375.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0010",
+      "name": "y=1850 р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 375.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0011",
+      "name": "y=3700 р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 375.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0012",
+      "name": "y=5850 р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 375.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0013",
+      "name": "y=8000 р1",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 375.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0014",
+      "name": "y=0 сплошн 125",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 125.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0015",
+      "name": "y=0 тело у лаги 01",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 200.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0016",
+      "name": "y=0 сплошн 400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0017",
+      "name": "y=0 тело у лаги 02",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 600.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0018",
+      "name": "y=0 сплошн 800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0019",
+      "name": "y=0 тело у лаги 03",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1000.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0020",
+      "name": "y=0 сплошн 1200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0021",
+      "name": "y=0 тело у лаги 04",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1400.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0022",
+      "name": "y=0 сплошн 1600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0023",
+      "name": "y=0 тело у лаги 05",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1800.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0024",
+      "name": "y=0 сплошн 2000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0025",
+      "name": "y=0 тело у лаги 06",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2200.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0026",
+      "name": "y=0 сплошн 2400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0027",
+      "name": "y=0 тело у лаги 07",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2600.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0028",
+      "name": "y=0 сплошн 2800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0029",
+      "name": "y=0 тело у лаги 08",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0030",
+      "name": "y=0 сплошн 3200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0031",
+      "name": "y=0 тело у лаги 09",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3400.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0032",
+      "name": "y=0 сплошн 3600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0033",
+      "name": "y=0 тело у лаги 10",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3800.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0034",
+      "name": "y=0 сплошн 4000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0035",
+      "name": "y=0 тело у лаги 11",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4200.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0036",
+      "name": "y=0 сплошн 4400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0037",
+      "name": "y=0 тело у лаги 12",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4600.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0038",
+      "name": "y=0 сплошн 4800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0039",
+      "name": "y=0 тело у лаги 13",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5000.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0040",
+      "name": "y=0 сплошн 5200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0041",
+      "name": "y=0 тело у лаги 14",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5400.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0042",
+      "name": "y=0 сплошн 5600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0043",
+      "name": "y=0 тело у лаги 15",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5800.0,
+        "y": 525.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0044",
+      "name": "y=0 сплошн 5875",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5875.0,
+        "y": 525.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0045",
+      "name": "y=3700 сплошн 125",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 125.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0046",
+      "name": "y=3700 тело у лаги 01",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0047",
+      "name": "y=3700 сплошн 400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0048",
+      "name": "y=3700 тело у лаги 02",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0049",
+      "name": "y=3700 сплошн 800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0050",
+      "name": "y=3700 тело у лаги 03",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1000.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0051",
+      "name": "y=3700 сплошн 1200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0052",
+      "name": "y=3700 тело у лаги 04",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0053",
+      "name": "y=3700 сплошн 1600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0054",
+      "name": "y=3700 тело у лаги 05",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0055",
+      "name": "y=3700 сплошн 2000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0056",
+      "name": "y=3700 тело у лаги 06",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0057",
+      "name": "y=3700 сплошн 2400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0058",
+      "name": "y=3700 тело у лаги 07",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0059",
+      "name": "y=3700 сплошн 2800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0060",
+      "name": "y=3700 тело у лаги 08",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0061",
+      "name": "y=3700 сплошн 3200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0062",
+      "name": "y=3700 тело у лаги 09",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0063",
+      "name": "y=3700 сплошн 3600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0064",
+      "name": "y=3700 тело у лаги 10",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0065",
+      "name": "y=3700 сплошн 4000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0066",
+      "name": "y=3700 тело у лаги 11",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0067",
+      "name": "y=3700 сплошн 4400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0068",
+      "name": "y=3700 тело у лаги 12",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0069",
+      "name": "y=3700 сплошн 4800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0070",
+      "name": "y=3700 тело у лаги 13",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5000.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0071",
+      "name": "y=3700 сплошн 5200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0072",
+      "name": "y=3700 тело у лаги 14",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5400.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0073",
+      "name": "y=3700 сплошн 5600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0074",
+      "name": "y=3700 тело у лаги 15",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5800.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0075",
+      "name": "y=3700 сплошн 5875",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5875.0,
+        "y": 525.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0076",
+      "name": "y=8000 сплошн 125",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 125.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0077",
+      "name": "y=8000 тело у лаги 01",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 200.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0078",
+      "name": "y=8000 сплошн 400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0079",
+      "name": "y=8000 тело у лаги 02",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 600.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0080",
+      "name": "y=8000 сплошн 800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0081",
+      "name": "y=8000 тело у лаги 03",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1000.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0082",
+      "name": "y=8000 сплошн 1200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0083",
+      "name": "y=8000 тело у лаги 04",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1400.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0084",
+      "name": "y=8000 сплошн 1600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0085",
+      "name": "y=8000 тело у лаги 05",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 1800.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0086",
+      "name": "y=8000 сплошн 2000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0087",
+      "name": "y=8000 тело у лаги 06",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2200.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0088",
+      "name": "y=8000 сплошн 2400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0089",
+      "name": "y=8000 тело у лаги 07",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2600.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0090",
+      "name": "y=8000 сплошн 2800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0091",
+      "name": "y=8000 тело у лаги 08",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0092",
+      "name": "y=8000 сплошн 3200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0093",
+      "name": "y=8000 тело у лаги 09",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3400.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0094",
+      "name": "y=8000 сплошн 3600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0095",
+      "name": "y=8000 тело у лаги 10",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 3800.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0096",
+      "name": "y=8000 сплошн 4000",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0097",
+      "name": "y=8000 тело у лаги 11",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4200.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0098",
+      "name": "y=8000 сплошн 4400",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0099",
+      "name": "y=8000 тело у лаги 12",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4600.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0100",
+      "name": "y=8000 сплошн 4800",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0101",
+      "name": "y=8000 тело у лаги 13",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5000.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0102",
+      "name": "y=8000 сплошн 5200",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0103",
+      "name": "y=8000 тело у лаги 14",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5400.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0104",
+      "name": "y=8000 сплошн 5600",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0105",
+      "name": "y=8000 тело у лаги 15",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5800.0,
+        "y": 525.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 100.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0106",
+      "name": "y=8000 сплошн 5875",
+      "tag": "Обвязка",
+      "pos": {
+        "x": 5875.0,
+        "y": 525.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 100.0,
+        "y": 150,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#ae7545"
+    },
+    {
+      "id": "b0107",
+      "name": "лага 01 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 200.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0108",
+      "name": "лага 01 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 200.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0109",
+      "name": "лага 02 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 600.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0110",
+      "name": "лага 02 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 600.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0111",
+      "name": "лага 03 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1000.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0112",
+      "name": "лага 03 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1000.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0113",
+      "name": "лага 04 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1400.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0114",
+      "name": "лага 04 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1400.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0115",
+      "name": "лага 05 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1800.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0116",
+      "name": "лага 05 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 1800.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0117",
+      "name": "лага 06 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 2200.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0118",
+      "name": "лага 06 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 2200.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0119",
+      "name": "лага 07 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 2600.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0120",
+      "name": "лага 07 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 2600.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0121",
+      "name": "лага 08 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3000.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0122",
+      "name": "лага 08 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3000.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0123",
+      "name": "лага 09 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3400.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0124",
+      "name": "лага 09 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3400.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0125",
+      "name": "лага 10 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3800.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0126",
+      "name": "лага 10 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 3800.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0127",
+      "name": "лага 11 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 4200.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0128",
+      "name": "лага 11 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 4200.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0129",
+      "name": "лага 12 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 4600.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0130",
+      "name": "лага 12 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 4600.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0131",
+      "name": "лага 13 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5000.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0132",
+      "name": "лага 13 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5000.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0133",
+      "name": "лага 14 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5400.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0134",
+      "name": "лага 14 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5400.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0135",
+      "name": "лага 15 A",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5800.0,
+        "y": 525.0,
+        "z": 1850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 3650.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0136",
+      "name": "лага 15 B",
+      "tag": "Лаги пола",
+      "pos": {
+        "x": 5800.0,
+        "y": 525.0,
+        "z": 5850.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150,
+        "z": 4250.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#c28b59"
+    },
+    {
+      "id": "b0137",
+      "name": "перемычка пола y=1275 №01",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0138",
+      "name": "перемычка пола y=1275 №02",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0139",
+      "name": "перемычка пола y=1275 №03",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0140",
+      "name": "перемычка пола y=1275 №04",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0141",
+      "name": "перемычка пола y=1275 №05",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0142",
+      "name": "перемычка пола y=1275 №06",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0143",
+      "name": "перемычка пола y=1275 №07",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0144",
+      "name": "перемычка пола y=1275 №08",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0145",
+      "name": "перемычка пола y=1275 №09",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0146",
+      "name": "перемычка пола y=1275 №10",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0147",
+      "name": "перемычка пола y=1275 №11",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0148",
+      "name": "перемычка пола y=1275 №12",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0149",
+      "name": "перемычка пола y=1275 №13",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0150",
+      "name": "перемычка пола y=1275 №14",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 1275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0151",
+      "name": "перемычка пола y=2475 №01",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0152",
+      "name": "перемычка пола y=2475 №02",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0153",
+      "name": "перемычка пола y=2475 №03",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0154",
+      "name": "перемычка пола y=2475 №04",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0155",
+      "name": "перемычка пола y=2475 №05",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0156",
+      "name": "перемычка пола y=2475 №06",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0157",
+      "name": "перемычка пола y=2475 №07",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0158",
+      "name": "перемычка пола y=2475 №08",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0159",
+      "name": "перемычка пола y=2475 №09",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0160",
+      "name": "перемычка пола y=2475 №10",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0161",
+      "name": "перемычка пола y=2475 №11",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0162",
+      "name": "перемычка пола y=2475 №12",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0163",
+      "name": "перемычка пола y=2475 №13",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0164",
+      "name": "перемычка пола y=2475 №14",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 2475.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0165",
+      "name": "перемычка пола y=4875 №01",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0166",
+      "name": "перемычка пола y=4875 №02",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0167",
+      "name": "перемычка пола y=4875 №03",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0168",
+      "name": "перемычка пола y=4875 №04",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0169",
+      "name": "перемычка пола y=4875 №05",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0170",
+      "name": "перемычка пола y=4875 №06",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0171",
+      "name": "перемычка пола y=4875 №07",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0172",
+      "name": "перемычка пола y=4875 №08",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0173",
+      "name": "перемычка пола y=4875 №09",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0174",
+      "name": "перемычка пола y=4875 №10",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0175",
+      "name": "перемычка пола y=4875 №11",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0176",
+      "name": "перемычка пола y=4875 №12",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0177",
+      "name": "перемычка пола y=4875 №13",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0178",
+      "name": "перемычка пола y=4875 №14",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 4875.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0179",
+      "name": "перемычка пола y=6075 №01",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0180",
+      "name": "перемычка пола y=6075 №02",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0181",
+      "name": "перемычка пола y=6075 №03",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0182",
+      "name": "перемычка пола y=6075 №04",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0183",
+      "name": "перемычка пола y=6075 №05",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0184",
+      "name": "перемычка пола y=6075 №06",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0185",
+      "name": "перемычка пола y=6075 №07",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0186",
+      "name": "перемычка пола y=6075 №08",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0187",
+      "name": "перемычка пола y=6075 №09",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0188",
+      "name": "перемычка пола y=6075 №10",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0189",
+      "name": "перемычка пола y=6075 №11",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0190",
+      "name": "перемычка пола y=6075 №12",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0191",
+      "name": "перемычка пола y=6075 №13",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0192",
+      "name": "перемычка пола y=6075 №14",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 6075.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0193",
+      "name": "перемычка пола y=7275 №01",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 400.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0194",
+      "name": "перемычка пола y=7275 №02",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 800.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0195",
+      "name": "перемычка пола y=7275 №03",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1200.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0196",
+      "name": "перемычка пола y=7275 №04",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 1600.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0197",
+      "name": "перемычка пола y=7275 №05",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2000.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0198",
+      "name": "перемычка пола y=7275 №06",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2400.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0199",
+      "name": "перемычка пола y=7275 №07",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 2800.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0200",
+      "name": "перемычка пола y=7275 №08",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3200.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0201",
+      "name": "перемычка пола y=7275 №09",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 3600.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0202",
+      "name": "перемычка пола y=7275 №10",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4000.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0203",
+      "name": "перемычка пола y=7275 №11",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4400.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0204",
+      "name": "перемычка пола y=7275 №12",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 4800.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0205",
+      "name": "перемычка пола y=7275 №13",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5200.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0206",
+      "name": "перемычка пола y=7275 №14",
+      "tag": "Перемычки пола",
+      "pos": {
+        "x": 5600.0,
+        "y": 525.0,
+        "z": 7275.0
+      },
+      "size": {
+        "x": 350.0,
+        "y": 150,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8f9f6c"
+    },
+    {
+      "id": "b0207",
+      "name": "Южная нижняя обвязка",
+      "tag": "Нижняя обвязка стен",
+      "pos": {
+        "x": 3000.0,
+        "y": 625.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#a9784e"
+    },
+    {
+      "id": "b0208",
+      "name": "Южная верх обвязка РЯД 1",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3195.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0209",
+      "name": "Южная верх обвязка РЯД 2",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3245.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0210",
+      "name": "Южная ОК-6 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1125.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0211",
+      "name": "Южная ОК-6 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2375.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0212",
+      "name": "Южная ОК-6 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1175.0,
+        "y": 1585.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0213",
+      "name": "Южная ОК-6 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2325.0,
+        "y": 1585.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0214",
+      "name": "Южная ОК-6 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 1750.0,
+        "y": 2595.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 1200.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0215",
+      "name": "Южная ОК-6 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 1750.0,
+        "y": 2595.0,
+        "z": 25.0
+      },
+      "size": {
+        "x": 1200.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0216",
+      "name": "Южная ОК-6 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 1500.0,
+        "y": 2920.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0217",
+      "name": "Южная ОК-6 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2000.0,
+        "y": 2920.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0218",
+      "name": "Южная ОК-6 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 1750.0,
+        "y": 895.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 1100.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0219",
+      "name": "Южная ОК-6 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 1500.0,
+        "y": 760.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 220.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0220",
+      "name": "Южная ОК-6 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2000.0,
+        "y": 760.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 220.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0221",
+      "name": "Южная ОК-1 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 3575.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0222",
+      "name": "Южная ОК-1 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 4825.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0223",
+      "name": "Южная ОК-1 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 3625.0,
+        "y": 1585.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0224",
+      "name": "Южная ОК-1 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 4775.0,
+        "y": 1585.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0225",
+      "name": "Южная ОК-1 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 4200.0,
+        "y": 2595.0,
+        "z": -25.0
+      },
+      "size": {
+        "x": 1200.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0226",
+      "name": "Южная ОК-1 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 4200.0,
+        "y": 2595.0,
+        "z": 25.0
+      },
+      "size": {
+        "x": 1200.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0227",
+      "name": "Южная ОК-1 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3950.0,
+        "y": 2920.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0228",
+      "name": "Южная ОК-1 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 4450.0,
+        "y": 2920.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0229",
+      "name": "Южная ОК-1 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 4200.0,
+        "y": 895.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 1100.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0230",
+      "name": "Южная ОК-1 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3950.0,
+        "y": 760.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 220.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0231",
+      "name": "Южная ОК-1 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 4450.0,
+        "y": 760.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 220.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0232",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 375.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0233",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 975.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0234",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2775.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0235",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3375.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0236",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5175.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0237",
+      "name": "Южная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5625.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0238",
+      "name": "Южная перемычка ОСП 01",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 212.5,
+        "y": 1900.0,
+        "z": -50.0
+      },
+      "size": {
+        "x": 275.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0239",
+      "name": "Южная перемычка ОСП 02",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 675.0,
+        "y": 1900.0,
+        "z": -50.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0240",
+      "name": "Южная перемычка ОСП 03",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 3075.0,
+        "y": 1900.0,
+        "z": -50.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0241",
+      "name": "Южная перемычка ОСП 04",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5400.0,
+        "y": 1900.0,
+        "z": -50.0
+      },
+      "size": {
+        "x": 400.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0242",
+      "name": "Южная перемычка ОСП 05",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5787.5,
+        "y": 1900.0,
+        "z": -50.0
+      },
+      "size": {
+        "x": 275.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0243",
+      "name": "Южная укосина 1",
+      "tag": "Укосины",
+      "pos": {
+        "x": 587.5,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 2720.482493970509,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 1.9571046865839015,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0244",
+      "name": "Южная укосина 2",
+      "tag": "Укосины",
+      "pos": {
+        "x": 2975.0,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 2770.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 1.9989176939225397,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0245",
+      "name": "Южная укосина 3",
+      "tag": "Укосины",
+      "pos": {
+        "x": 5387.5,
+        "y": 1910.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 2739.71257616561,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 1.9740106643777549,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0246",
+      "name": "Северная нижняя обвязка",
+      "tag": "Нижняя обвязка стен",
+      "pos": {
+        "x": 3000.0,
+        "y": 625.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#a9784e"
+    },
+    {
+      "id": "b0247",
+      "name": "Северная верх обвязка РЯД 1",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3195.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0248",
+      "name": "Северная верх обвязка РЯД 2",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3245.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0249",
+      "name": "Северная Д-1 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 370.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0250",
+      "name": "Северная Д-1 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1420.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0251",
+      "name": "Северная Д-1 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 420.0,
+        "y": 1685.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2070.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0252",
+      "name": "Северная Д-1 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1370.0,
+        "y": 1685.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2070.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0253",
+      "name": "Северная Д-1 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 895.0,
+        "y": 2795.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 1000.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0254",
+      "name": "Северная Д-1 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 745.0,
+        "y": 3020.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 300.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0255",
+      "name": "Северная Д-1 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 1045.0,
+        "y": 3020.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 300.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0256",
+      "name": "Северная ОК-2 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2825.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0257",
+      "name": "Северная ОК-2 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 4175.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0258",
+      "name": "Северная ОК-2 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2875.0,
+        "y": 1585.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0259",
+      "name": "Северная ОК-2 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 4125.0,
+        "y": 1585.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 1870.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0260",
+      "name": "Северная ОК-2 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 3500.0,
+        "y": 2595.0,
+        "z": 7975.0
+      },
+      "size": {
+        "x": 1300.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0261",
+      "name": "Северная ОК-2 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 3500.0,
+        "y": 2595.0,
+        "z": 8025.0
+      },
+      "size": {
+        "x": 1300.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0262",
+      "name": "Северная ОК-2 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3200.0,
+        "y": 2920.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0263",
+      "name": "Северная ОК-2 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3800.0,
+        "y": 2920.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 500.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0264",
+      "name": "Северная ОК-2 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 3500.0,
+        "y": 1495.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 1200.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0265",
+      "name": "Северная ОК-2 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3200.0,
+        "y": 1060.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 820.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0266",
+      "name": "Северная ОК-2 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3800.0,
+        "y": 1060.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 820.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0267",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 1575.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0268",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2175.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0269",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2775.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0270",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 4575.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0271",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5175.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0272",
+      "name": "Северная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5625.0,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0273",
+      "name": "Северная перемычка ОСП 01",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 1875.0,
+        "y": 1900.0,
+        "z": 8050.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0274",
+      "name": "Северная перемычка ОСП 02",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 2475.0,
+        "y": 1900.0,
+        "z": 8050.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0275",
+      "name": "Северная перемычка ОСП 03",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 4875.0,
+        "y": 1900.0,
+        "z": 8050.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0276",
+      "name": "Северная перемычка ОСП 04",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5400.0,
+        "y": 1900.0,
+        "z": 8050.0
+      },
+      "size": {
+        "x": 400.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0277",
+      "name": "Северная перемычка ОСП 05",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5787.5,
+        "y": 1900.0,
+        "z": 8050.0
+      },
+      "size": {
+        "x": 275.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0278",
+      "name": "Северная укосина 1",
+      "tag": "Укосины",
+      "pos": {
+        "x": 2122.5,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 2861.192933026363,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 2.0641459097733823,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0279",
+      "name": "Северная укосина 2",
+      "tag": "Укосины",
+      "pos": {
+        "x": 5062.5,
+        "y": 1910.0,
+        "z": 8000.0
+      },
+      "size": {
+        "x": 3053.854122252731,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 2.171059896284729,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0280",
+      "name": "Западная нижняя обвязка",
+      "tag": "Нижняя обвязка стен",
+      "pos": {
+        "x": 0.0,
+        "y": 625.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#a9784e"
+    },
+    {
+      "id": "b0281",
+      "name": "Западная верх обвязка РЯД 1",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 3195.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0282",
+      "name": "Западная верх обвязка РЯД 2",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 0.0,
+        "y": 3245.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0283",
+      "name": "Западная ОК-3 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 225.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0284",
+      "name": "Западная ОК-3 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 1575.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0285",
+      "name": "Западная ОК-3 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1585.0,
+        "z": 275.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0286",
+      "name": "Западная ОК-3 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1585.0,
+        "z": 1525.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0287",
+      "name": "Западная ОК-3 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": -25.0,
+        "y": 2595.0,
+        "z": 900.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0288",
+      "name": "Западная ОК-3 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 25.0,
+        "y": 2595.0,
+        "z": 900.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0289",
+      "name": "Западная ОК-3 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 2920.0,
+        "z": 600.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0290",
+      "name": "Западная ОК-3 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 2920.0,
+        "z": 1200.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0291",
+      "name": "Западная ОК-3 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 0.0,
+        "y": 1395.0,
+        "z": 900.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 1200.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0292",
+      "name": "Западная ОК-3 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1010.0,
+        "z": 600.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 720.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0293",
+      "name": "Западная ОК-3 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1010.0,
+        "z": 1200.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 720.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0294",
+      "name": "Западная ОК-4 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 6475.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0295",
+      "name": "Западная ОК-4 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 7825.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0296",
+      "name": "Западная ОК-4 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1585.0,
+        "z": 6525.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0297",
+      "name": "Западная ОК-4 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 0.0,
+        "y": 1585.0,
+        "z": 7775.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0298",
+      "name": "Западная ОК-4 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": -25.0,
+        "y": 2595.0,
+        "z": 7150.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0299",
+      "name": "Западная ОК-4 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 25.0,
+        "y": 2595.0,
+        "z": 7150.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0300",
+      "name": "Западная ОК-4 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 2920.0,
+        "z": 6850.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0301",
+      "name": "Западная ОК-4 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 2920.0,
+        "z": 7450.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0302",
+      "name": "Западная ОК-4 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 0.0,
+        "y": 1295.0,
+        "z": 7150.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 1200.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0303",
+      "name": "Западная ОК-4 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 960.0,
+        "z": 6850.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 620.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0304",
+      "name": "Западная ОК-4 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 960.0,
+        "z": 7450.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 620.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0305",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 2025.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0306",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 2625.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0307",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 3225.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0308",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 3825.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0309",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 4425.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0310",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 5025.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0311",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 5625.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0312",
+      "name": "Западная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 0.0,
+        "y": 1910.0,
+        "z": 6225.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0313",
+      "name": "Западная перемычка ОСП 01",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 2325.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0314",
+      "name": "Западная перемычка ОСП 02",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 2925.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0315",
+      "name": "Западная перемычка ОСП 03",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 3525.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0316",
+      "name": "Западная перемычка ОСП 04",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 4125.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0317",
+      "name": "Западная перемычка ОСП 05",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 4725.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0318",
+      "name": "Западная перемычка ОСП 06",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 5325.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0319",
+      "name": "Западная перемычка ОСП 07",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": -50.0,
+        "y": 1900.0,
+        "z": 5925.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0320",
+      "name": "Западная укосина 1",
+      "tag": "Укосины",
+      "pos": {
+        "x": 0.0,
+        "y": 4025.0,
+        "z": 1910.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 5465.610670364291,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": -2.6623980158290217,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0321",
+      "name": "Восточная нижняя обвязка",
+      "tag": "Нижняя обвязка стен",
+      "pos": {
+        "x": 6000.0,
+        "y": 625.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#a9784e"
+    },
+    {
+      "id": "b0322",
+      "name": "Восточная верх обвязка РЯД 1",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 3195.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0323",
+      "name": "Восточная верх обвязка РЯД 2",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 6000.0,
+        "y": 3245.0,
+        "z": 4000.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 8150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0324",
+      "name": "Восточная ОК-5 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 5675.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0325",
+      "name": "Восточная ОК-5 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 7025.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0326",
+      "name": "Восточная ОК-5 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 6000.0,
+        "y": 1585.0,
+        "z": 5725.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0327",
+      "name": "Восточная ОК-5 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 6000.0,
+        "y": 1585.0,
+        "z": 6975.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 1870.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0328",
+      "name": "Восточная ОК-5 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 5975.0,
+        "y": 2595.0,
+        "z": 6350.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0329",
+      "name": "Восточная ОК-5 ригель 2",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 6025.0,
+        "y": 2595.0,
+        "z": 6350.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 1300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0330",
+      "name": "Восточная ОК-5 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 2920.0,
+        "z": 6050.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0331",
+      "name": "Восточная ОК-5 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 2920.0,
+        "z": 6650.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 500.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0332",
+      "name": "Восточная ОК-5 подоконка",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 6000.0,
+        "y": 1395.0,
+        "z": 6350.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 50.0,
+        "z": 1200.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0333",
+      "name": "Восточная ОК-5 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1010.0,
+        "z": 6050.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 720.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0334",
+      "name": "Восточная ОК-5 стойка подоконная",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1010.0,
+        "z": 6650.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 720.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0335",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 225.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0336",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 825.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0337",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 1425.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0338",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 2025.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0339",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 2625.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0340",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 3225.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0341",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 3825.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0342",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 4425.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0343",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 5025.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0344",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 5625.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0345",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 7425.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0346",
+      "name": "Восточная стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 6000.0,
+        "y": 1910.0,
+        "z": 7775.0
+      },
+      "size": {
+        "x": 150.0,
+        "y": 2520.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0347",
+      "name": "Восточная перемычка ОСП 01",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 62.5
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 275.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0348",
+      "name": "Восточная перемычка ОСП 02",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 525.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0349",
+      "name": "Восточная перемычка ОСП 03",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 1125.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0350",
+      "name": "Восточная перемычка ОСП 04",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 1725.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0351",
+      "name": "Восточная перемычка ОСП 05",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 2325.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0352",
+      "name": "Восточная перемычка ОСП 06",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 2925.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0353",
+      "name": "Восточная перемычка ОСП 07",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 3525.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0354",
+      "name": "Восточная перемычка ОСП 08",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 4125.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0355",
+      "name": "Восточная перемычка ОСП 09",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 4725.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0356",
+      "name": "Восточная перемычка ОСП 10",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 5325.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 550.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0357",
+      "name": "Восточная перемычка ОСП 11",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 7600.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 300.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0358",
+      "name": "Восточная перемычка ОСП 12",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5950.0,
+        "y": 1900.0,
+        "z": 7937.5
+      },
+      "size": {
+        "x": 50.0,
+        "y": 150.0,
+        "z": 275.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0359",
+      "name": "Восточная укосина 1",
+      "tag": "Укосины",
+      "pos": {
+        "x": 6000.0,
+        "y": 2787.5,
+        "z": 1910.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 6255.079935540392,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": -2.726939447536006,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0360",
+      "name": "Восточная укосина 2",
+      "tag": "Укосины",
+      "pos": {
+        "x": 6000.0,
+        "y": 7562.5,
+        "z": 1910.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2720.4824939705095,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": -1.9571046865839015,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0361",
+      "name": "Несущая y=3700 нижняя обвязка",
+      "tag": "Нижняя обвязка стен",
+      "pos": {
+        "x": 3000.0,
+        "y": 625.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#a9784e"
+    },
+    {
+      "id": "b0362",
+      "name": "Несущая y=3700 верх обвязка РЯД 1",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3195.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0363",
+      "name": "Несущая y=3700 верх обвязка РЯД 2",
+      "tag": "Верхняя обвязка",
+      "pos": {
+        "x": 3000.0,
+        "y": 3245.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 5850.0,
+        "y": 50.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#e1b77f"
+    },
+    {
+      "id": "b0364",
+      "name": "Несущая y=3700 П-1 корольковая слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1800.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0365",
+      "name": "Несущая y=3700 П-1 корольковая справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2600.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0366",
+      "name": "Несущая y=3700 П-1 подригельная слева",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 1850.0,
+        "y": 1685.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2070.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0367",
+      "name": "Несущая y=3700 П-1 подригельная справа",
+      "tag": "Усиление проёмов",
+      "pos": {
+        "x": 2550.0,
+        "y": 1685.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2070.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d07d54"
+    },
+    {
+      "id": "b0368",
+      "name": "Несущая y=3700 П-1 ригель 1",
+      "tag": "Ригели и подоконники",
+      "pos": {
+        "x": 2200.0,
+        "y": 2795.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 750.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#bb875d"
+    },
+    {
+      "id": "b0369",
+      "name": "Несущая y=3700 П-1 стойка над",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2175.0,
+        "y": 3020.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 300.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0370",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 375.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0371",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 975.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0372",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 1575.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0373",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 2775.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0374",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3375.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0375",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 3975.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0376",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 4575.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0377",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5175.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0378",
+      "name": "Несущая y=3700 стойка",
+      "tag": "Стойки",
+      "pos": {
+        "x": 5625.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 50.0,
+        "y": 2520.0,
+        "z": 150.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#d5a06b"
+    },
+    {
+      "id": "b0379",
+      "name": "Несущая y=3700 перемычка ОСП 01",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 212.5,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 275.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0380",
+      "name": "Несущая y=3700 перемычка ОСП 02",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 675.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0381",
+      "name": "Несущая y=3700 перемычка ОСП 03",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 1275.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0382",
+      "name": "Несущая y=3700 перемычка ОСП 04",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 3075.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0383",
+      "name": "Несущая y=3700 перемычка ОСП 05",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 3675.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0384",
+      "name": "Несущая y=3700 перемычка ОСП 06",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 4275.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0385",
+      "name": "Несущая y=3700 перемычка ОСП 07",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 4875.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 550.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0386",
+      "name": "Несущая y=3700 перемычка ОСП 08",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5400.0,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 400.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0387",
+      "name": "Несущая y=3700 перемычка ОСП 09",
+      "tag": "Перемычки стен",
+      "pos": {
+        "x": 5787.5,
+        "y": 1900.0,
+        "z": 3750.0
+      },
+      "size": {
+        "x": 275.0,
+        "y": 150.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 0.0,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#879878"
+    },
+    {
+      "id": "b0388",
+      "name": "Несущая y=3700 укосина 1",
+      "tag": "Укосины",
+      "pos": {
+        "x": 924.9999999999999,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 3039.8026251715746,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 2.164273328209085,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    },
+    {
+      "id": "b0389",
+      "name": "Несущая y=3700 укосина 2",
+      "tag": "Укосины",
+      "pos": {
+        "x": 4275.0,
+        "y": 1910.0,
+        "z": 3700.0
+      },
+      "size": {
+        "x": 4152.156066431029,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "rot": 0,
+      "rotX": 0.0,
+      "rotZ": 2.4894212418327233,
+      "cut": null,
+      "anchored": true,
+      "fastened": false,
+      "color": "#8da2b0"
+    }
+  ],
+  "fasteners": []
+}

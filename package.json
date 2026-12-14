@@ -1,6 +1,6 @@
 {
   "name": "framecraft-house",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "3D frame house workshop — editable timber frame prototype",
   "main": "electron/main.cjs",
   "author": "FrameCraft",

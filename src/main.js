@@ -3,8 +3,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import './style.css';
 
 const app = document.querySelector('#app');
-const TAGS = ['Обвязка','Лаги пола','Стойки','Верхняя обвязка','Укосины','Крепёж','Новые доски'];
-const COLORS = {'Обвязка':'#ae7545','Лаги пола':'#c28b59','Стойки':'#d5a06b','Верхняя обвязка':'#e1b77f','Укосины':'#8da2b0','Крепёж':'#9eabb2','Новые доски':'#e2c390'};
+const TAGS = ['Обвязка','Лаги пола','Перемычки пола','Нижняя обвязка стен','Стойки','Усиление проёмов','Ригели и подоконники','Перемычки стен','Верхняя обвязка','Укосины','Крепёж','Новые доски'];
+const COLORS = {'Обвязка':'#ae7545','Лаги пола':'#c28b59','Перемычки пола':'#8f9f6c','Нижняя обвязка стен':'#a9784e','Стойки':'#d5a06b','Усиление проёмов':'#d07d54','Ригели и подоконники':'#bb875d','Перемычки стен':'#879878','Верхняя обвязка':'#e1b77f','Укосины':'#8da2b0','Крепёж':'#9eabb2','Новые доски':'#e2c390'};
 const state = { boards:[], fasteners:[], settings:{length:6000,width:8000,height:2650,spacing:600}, selected:null, hidden:new Set(), physics:false };
 let scene,camera,renderer,controls,raycaster,mouse,boardRoot,fastRoot,grid,selectedMesh=null, animFrame, lastPhysics=0, dirty=false;
 let history=[], future=[];
@@ -41,7 +41,7 @@ app.innerHTML = `
   <section class="viewport-wrap"><div id="viewport" class="viewport"></div>
    <div class="badge">3D · ортографическая сетка · размеры в мм</div>
    <div class="viewtools"><button id="homeView">⌂ Вписать</button><button id="topView">Вид сверху</button><button id="toggleGrid">Сетка ✓</button></div>
-   <div class="hint">ЛКМ — выбрать · перетаскивание — вращать · колёсико — масштаб · ПКМ — сдвиг</div><div id="toast" class="toast"></div>
+   <div class="hint">ЛКМ перетаскивать пустое место — вращать · колесо — масштаб · ПКМ по доске + перетаскивание — двигать · колесо при захвате — высота</div><div id="toast" class="toast"></div>
   </section>
   <aside class="sidebar right">
    <div class="right-section"><div class="panel-title">Свойства детали</div><div id="inspector"><div class="muted">Выберите деталь в 3D, чтобы изменить размеры, положение или выполнить операцию.</div></div></div>
@@ -65,13 +65,20 @@ function init3D(){
  grid=new THREE.GridHelper(25000,50,'#657681','#34434b'); grid.position.set(0,1,0); scene.add(grid);
  boardRoot=new THREE.Group(); fastRoot=new THREE.Group(); scene.add(boardRoot,fastRoot);
  raycaster=new THREE.Raycaster(); mouse=new THREE.Vector2();
- renderer.domElement.addEventListener('pointerdown',onCanvasClick); window.addEventListener('resize',resize);
+ renderer.domElement.addEventListener('pointerdown',onCanvasClick);
+ renderer.domElement.addEventListener('pointerdown',onRightGrab,true);
+ renderer.domElement.addEventListener('pointermove',onBoardDrag,true);
+ renderer.domElement.addEventListener('pointerup',finishBoardDrag,true);
+ renderer.domElement.addEventListener('pointercancel',finishBoardDrag,true);
+ renderer.domElement.addEventListener('wheel',onGrabWheel,{capture:true,passive:false});
+ renderer.domElement.addEventListener('contextmenu',e=>e.preventDefault());
+ window.addEventListener('resize',resize);
  animate();
 }
 function resize(){if(!renderer)return;const w=viewport.clientWidth,h=viewport.clientHeight;renderer.setSize(w,h);const a=w/h, f=10000;camera.left=-f*a/2;camera.right=f*a/2;camera.top=f/2;camera.bottom=-f/2;camera.updateProjectionMatrix();}
 function animate(t=0){animFrame=requestAnimationFrame(animate);controls.update();if(state.physics){let dt=Math.min((t-lastPhysics)/1000,.04);if(lastPhysics&&dt>0)physicsStep(dt);lastPhysics=t;} renderer.render(scene,camera);}
 function makeId(){return 'p'+Math.random().toString(36).slice(2,10)}
-function defaultBoard(name='Доска',tag='Новые доски',pos={x:3000,y:100,z:4000},size={x:2400,y:50,z:150},anchored=false){return {id:makeId(),name,tag,pos:{...pos},size:{...size},rot:0,cut:null,anchored,fastened:false,color:COLORS[tag]||COLORS['Новые доски']};}
+function defaultBoard(name='Доска',tag='Новые доски',pos={x:3000,y:100,z:4000},size={x:2400,y:50,z:150},anchored=false){return {id:makeId(),name,tag,pos:{...pos},size:{...size},rot:0,rotX:0,rotZ:0,cut:null,anchored,fastened:false,color:COLORS[tag]||COLORS['Новые доски']};}
 function geoFor(b){
  const sx=Math.max(1,b.size.x),sy=Math.max(1,b.size.y),sz=Math.max(1,b.size.z);
  if(b.cut?.type==='bevel'||b.cut?.type==='quarter'){
@@ -94,10 +101,10 @@ function geoFor(b){
  }
  return new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),new THREE.MeshStandardMaterial({color:b.color,roughness:.78,metalness:.02}));
 }
-function boardMesh(b){const m=geoFor(b);m.position.set(b.pos.x,b.pos.y,b.pos.z);m.rotation.y+=b.rot||0;m.castShadow=true;m.receiveShadow=true;m.userData.boardId=b.id;return m;}
+function boardMesh(b){const m=geoFor(b);m.position.set(b.pos.x,b.pos.y,b.pos.z);m.rotation.x+=b.rotX||0;m.rotation.y+=b.rotY||b.rot||0;m.rotation.z+=b.rotZ||0;m.castShadow=true;m.receiveShadow=true;m.userData.boardId=b.id;return m;}
 function clearGroup(g){while(g.children.length){const o=g.children.pop();o.geometry?.dispose();if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material?.dispose();}}
 function renderState(){clearGroup(boardRoot);clearGroup(fastRoot);for(const b of state.boards){if(state.hidden.has(b.tag))continue;boardRoot.add(boardMesh(b));}for(const f of state.fasteners){if(state.hidden.has('Крепёж'))continue;const mesh=makeFastenerMesh(f);fastRoot.add(mesh);}refreshUI();dirty=true;}
-function makeFastenerMesh(f){const len=f.type==='Саморез'?105:85,r=f.type==='Саморез'?5:4;const geom=new THREE.CylinderGeometry(r,r,len,8);const mat=new THREE.MeshStandardMaterial({color:f.type==='Саморез'?'#8798a1':'#b9a486',metalness:.78,roughness:.28});const m=new THREE.Mesh(geom,mat);m.position.set(f.pos.x,f.pos.y,f.pos.z);m.rotation.z=Math.PI/2;m.castShadow=true;return m;}
+function makeFastenerMesh(f){const len=f.type==='Саморез'?105:85,r=f.type==='Саморез'?5:4;const geom=new THREE.CylinderGeometry(r,r,len,8);const mat=new THREE.MeshStandardMaterial({color:f.type==='Саморез'?'#8798a1':'#b9a486',metalness:.78,roughness:.28});const m=new THREE.Mesh(geom,mat);m.position.set(f.pos.x,f.pos.y,f.pos.z);m.rotation.z=Math.PI/2;m.castShadow=true;m.userData.fastenerId=f.id;return m;}
 function setBoard(b){const idx=state.boards.findIndex(x=>x.id===b.id);if(idx>=0)state.boards[idx]=b;}
 function generateHouse(settings){state.settings={...settings};state.boards=[];state.fasteners=[];state.selected=null;const L=+settings.length,W=+settings.width,H=+settings.height,S=+settings.spacing;let n=1;
  const add=(name,tag,pos,size)=>state.boards.push(defaultBoard(`${name} ${String(n++).padStart(2,'0')}`,tag,pos,size,true));
@@ -116,7 +123,16 @@ function generateHouse(settings){state.settings={...settings};state.boards=[];st
  makeLongWall(150);makeLongWall(W-150);makeEndWall(150);makeEndWall(L-150);
  state.hidden.clear();state.physics=false;document.querySelector('#physics').checked=false;renderState();fitView();toast('Создан каркас 6 × 8 м. Выберите доску для редактирования.');
 }
-function onCanvasClick(e){if(e.button!==0)return;if(activeTool==='nail'||activeTool==='screw'){if(!state.selected){toast('Сначала выберите доску.');return;}addFastener(activeTool==='nail'?'Гвоздь':'Саморез');return;}if(activeTool==='board'){placeBoard(e);return;}const rect=renderer.domElement.getBoundingClientRect();mouse.x=((e.clientX-rect.left)/rect.width)*2-1;mouse.y=-((e.clientY-rect.top)/rect.height)*2+1;raycaster.setFromCamera(mouse,camera);const hits=raycaster.intersectObjects(boardRoot.children,false);if(hits.length){state.selected=hits[0].object.userData.boardId;highlightSelection();refreshUI();}else{state.selected=null;highlightSelection();refreshUI();}}
+function pointerNdc(e){const rect=renderer.domElement.getBoundingClientRect();mouse.x=((e.clientX-rect.left)/rect.width)*2-1;mouse.y=-((e.clientY-rect.top)/rect.height)*2+1;return mouse;}
+function pickBoard(e){pointerNdc(e);raycaster.setFromCamera(mouse,camera);return raycaster.intersectObjects(boardRoot.children,false)[0]||null;}
+function pointOnHorizontalPlane(e,y){pointerNdc(e);raycaster.setFromCamera(mouse,camera);const plane=new THREE.Plane(new THREE.Vector3(0,1,0),-y);const p=new THREE.Vector3();return raycaster.ray.intersectPlane(plane,p)?p:null;}
+let dragState=null;
+function onRightGrab(e){if(e.button!==2||activeTool!=='select')return;const hit=pickBoard(e);if(!hit)return;e.preventDefault();e.stopImmediatePropagation();const b=state.boards.find(x=>x.id===hit.object.userData.boardId);if(!b)return;state.selected=b.id;highlightSelection();refreshUI();const planePoint=pointOnHorizontalPlane(e,b.pos.y)||new THREE.Vector3(b.pos.x,b.pos.y,b.pos.z);dragState={pointerId:e.pointerId,boardId:b.id,planeY:b.pos.y,offsetX:b.pos.x-planePoint.x,offsetZ:b.pos.z-planePoint.z,historySaved:false,moved:false};controls.enabled=false;try{renderer.domElement.setPointerCapture(e.pointerId);}catch(_){}toast('Захват доски: тащите мышью; прокрутка меняет высоту.');}
+function saveDragHistory(){if(dragState&&!dragState.historySaved){commit();dragState.historySaved=true;}}
+function onBoardDrag(e){if(!dragState||e.pointerId!==dragState.pointerId)return;e.preventDefault();const p=pointOnHorizontalPlane(e,dragState.planeY);if(!p)return;const b=state.boards.find(x=>x.id===dragState.boardId);if(!b)return;let nx=p.x+dragState.offsetX,nz=p.z+dragState.offsetZ;if(e.shiftKey){nx=Math.round(nx/50)*50;nz=Math.round(nz/50)*50;}if(Math.abs(nx-b.pos.x)<.5&&Math.abs(nz-b.pos.z)<.5)return;saveDragHistory();const dx=nx-b.pos.x,dz=nz-b.pos.z;b.pos.x=nx;b.pos.z=nz;dragState.moved=true;const mesh=boardRoot.children.find(m=>m.userData.boardId===b.id);if(mesh)mesh.position.set(b.pos.x,b.pos.y,b.pos.z);for(const f of state.fasteners.filter(x=>x.boardId===b.id)){f.pos.x+=dx;f.pos.z+=dz;const fm=fastRoot.children.find(m=>m.userData.fastenerId===f.id);if(fm)fm.position.set(f.pos.x,f.pos.y,f.pos.z);}}
+function onGrabWheel(e){if(!dragState)return;e.preventDefault();e.stopPropagation();const b=state.boards.find(x=>x.id===dragState.boardId);if(!b)return;saveDragHistory();const unit=e.shiftKey?250:50;const ticks=Math.max(1,Math.round(Math.abs(e.deltaY)/100));const dy=-Math.sign(e.deltaY)*unit*ticks;b.pos.y+=dy;dragState.planeY=b.pos.y;const mesh=boardRoot.children.find(m=>m.userData.boardId===b.id);if(mesh)mesh.position.y=b.pos.y;for(const f of state.fasteners.filter(x=>x.boardId===b.id)){f.pos.y+=dy;const fm=fastRoot.children.find(m=>m.userData.fastenerId===f.id);if(fm)fm.position.y=f.pos.y;}const planePoint=pointOnHorizontalPlane(e,b.pos.y);if(planePoint){dragState.offsetX=b.pos.x-planePoint.x;dragState.offsetZ=b.pos.z-planePoint.z;}dragState.moved=true;}
+function finishBoardDrag(e){if(!dragState||e.pointerId!==dragState.pointerId)return;const moved=dragState.moved;dragState=null;controls.enabled=true;if(moved){renderState();highlightSelection();toast('Доска установлена. Положение обновлено в свойствах.');}try{renderer.domElement.releasePointerCapture(e.pointerId);}catch(_){} }
+function onCanvasClick(e){if(e.button!==0)return;if(activeTool==='nail'||activeTool==='screw'){if(!state.selected){toast('Сначала выберите доску.');return;}addFastener(activeTool==='nail'?'Гвоздь':'Саморез');return;}if(activeTool==='board'){placeBoard(e);return;}const hit=pickBoard(e);if(hit){state.selected=hit.object.userData.boardId;highlightSelection();refreshUI();}else{state.selected=null;highlightSelection();refreshUI();}}
 let activeTool='select';document.querySelectorAll('[data-tool]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-tool]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeTool=btn.dataset.tool;toast(activeTool==='select'?'Режим выбора':activeTool==='board'?'Щёлкните по сетке, чтобы поставить доску':activeTool==='nail'?'Выберите доску, затем щёлкните для гвоздя':'Выберите доску, затем щёлкните для самореза');}));
 function highlightSelection(){if(selectedMesh){selectedMesh.material.emissive?.set('#000000');selectedMesh.material.emissiveIntensity=0;}selectedMesh=boardRoot.children.find(m=>m.userData.boardId===state.selected)||null;if(selectedMesh&&selectedMesh.material.emissive){selectedMesh.material.emissive.set('#69411d');selectedMesh.material.emissiveIntensity=.3;}}
 function placeBoard(e){const rect=renderer.domElement.getBoundingClientRect();mouse.x=((e.clientX-rect.left)/rect.width)*2-1;mouse.y=-((e.clientY-rect.top)/rect.height)*2+1;raycaster.setFromCamera(mouse,camera);const plane=new THREE.Plane(new THREE.Vector3(0,1,0),0),p=new THREE.Vector3();if(raycaster.ray.intersectPlane(plane,p)){commit();const b=defaultBoard('Новая доска','Новые доски',{x:Math.round(p.x/50)*50,y:75,z:Math.round(p.z/50)*50},{x:2400,y:50,z:150},false);state.boards.push(b);state.selected=b.id;renderState();highlightSelection();toast('Доска поставлена на плоскость пола.');}}
