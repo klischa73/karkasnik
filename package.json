@@ -1,6 +1,6 @@
 {
   "name": "framecraft-house",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "3D frame house workshop — editable timber frame prototype",
   "main": "electron/main.cjs",
   "author": "FrameCraft",
@@ -21,12 +21,33 @@
   },
   "build": {
     "compression": "normal",
-    "electronLanguages": ["en-US", "ru"],
-    "portable": { "useZip": true },
+    "electronLanguages": [
+      "en-US",
+      "ru"
+    ],
+    "portable": {
+      "useZip": true
+    },
     "appId": "ru.framecraft.house",
     "productName": "FrameCraft Дом",
-    "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "package.json"],
-    "win": { "target": [{ "target": "portable", "arch": ["x64"] }] }
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/framecraft.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
   }
 }
