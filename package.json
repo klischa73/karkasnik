@@ -1,0 +1,32 @@
+{
+  "name": "framecraft-house",
+  "version": "0.1.0",
+  "description": "3D frame house workshop — editable timber frame prototype",
+  "main": "electron/main.cjs",
+  "author": "FrameCraft",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "desktop": "electron .",
+    "dist:win": "npm run build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "three": "^0.183.0"
+  },
+  "devDependencies": {
+    "electron": "^37.10.3",
+    "electron-builder": "^26.18.0",
+    "vite": "^7.3.1"
+  },
+  "build": {
+    "compression": "normal",
+    "electronLanguages": ["en-US", "ru"],
+    "portable": { "useZip": true },
+    "appId": "ru.framecraft.house",
+    "productName": "FrameCraft Дом",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }] }
+  }
+}
